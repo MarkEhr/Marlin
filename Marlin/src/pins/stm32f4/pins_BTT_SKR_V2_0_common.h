@@ -244,13 +244,13 @@
   #define HEATER_0_PIN                      PB3   // Heater0
 #endif
 #ifndef HEATER_1_PIN
-  #define HEATER_1_PIN                      PB4   // Heater1
+  #define HEATER_1_PIN                      -1    // HE1 (PB4) repurposed as part-cooling fan (FAN0_PIN)
 #endif
 #ifndef HEATER_BED_PIN
   #define HEATER_BED_PIN                    PD7   // Hotbed
 #endif
 #ifndef FAN0_PIN
-  #define FAN0_PIN                          PB7   // Fan0
+  #define FAN0_PIN                          PB4   // Part-cooling fan wired to HE1 header (was PB7/Fan0)
 #endif
 
 #if HAS_CUTTER
